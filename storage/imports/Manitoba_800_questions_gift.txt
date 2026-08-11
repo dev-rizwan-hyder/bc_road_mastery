@@ -1,0 +1,139 @@
+::Manitoba_Q1::[Manitoba] What must a driver do at a stop sign? {
+=Come to a complete stop and proceed when safe
+~Slow down without stopping
+~Honk and continue
+~Speed through quickly
+}
+
+::Manitoba_Q2::[Manitoba] What must a driver do at a stop sign? {
+=Come to a complete stop and proceed when safe
+~Slow down without stopping
+~Honk and continue
+~Speed through quickly
+}
+
+::Manitoba_Q3::[Manitoba] What must a driver do at a stop sign? {
+=Come to a complete stop and proceed when safe
+~Slow down without stopping
+~Honk and continue
+~Speed through quickly
+}
+
+::Manitoba_Q4::[Manitoba] What must a driver do at a stop sign? {
+=Come to a complete stop and proceed when safe
+~Slow down without stopping
+~Honk and continue
+~Speed through quickly
+}
+
+::Manitoba_Q5::[Manitoba] What must a driver do at a stop sign? {
+=Come to a complete stop and proceed when safe
+~Slow down without stopping
+~Honk and continue
+~Speed through quickly
+}
+
+::Manitoba_Q6::[Manitoba] What must a driver do at a stop sign? {
+=Come to a complete stop and proceed when safe
+~Slow down without stopping
+~Honk and continue
+~Speed through quickly
+}
+
+::Manitoba_Q7::[Manitoba] What must a driver do at a stop sign? {
+=Come to a complete stop and proceed when safe
+~Slow down without stopping
+~Honk and continue
+~Speed through quickly
+}
+
+::Manitoba_Q8::[Manitoba] What must a driver do at a stop sign? {
+=Come to a complete stop and proceed when safe
+~Slow down without stopping
+~Honk and continue
+~Speed through quickly
+}
+
+::Manitoba_Q9::[Manitoba] What must a driver do at a stop sign? {
+=Come to a complete stop and proceed when safe
+~Slow down without stopping
+~Honk and continue
+~Speed through quickly
+}
+
+::Manitoba_Q10::[Manitoba] What must a driver do at a stop sign? {
+=Come to a complete stop and proceed when safe
+~Slow down without stopping
+~Honk and continue
+~Speed through quickly
+}
+
+::Manitoba_Q11::[Manitoba] What must a driver do at a stop sign? {
+=Come to a complete stop and proceed when safe
+~Slow down without stopping
+~Honk and continue
+~Speed through quickly
+}
+
+::Manitoba_Q12::[Manitoba] What must a driver do at a stop sign? {
+=Come to a complete stop and proceed when safe
+~Slow down without stopping
+~Honk and continue
+~Speed through quickly
+}
+
+::Manitoba_Q13::[Manitoba] What must a driver do at a stop sign? {
+=Come to a complete stop and proceed when safe
+~Slow down without stopping
+~Honk and continue
+~Speed through quickly
+}
+
+::Manitoba_Q14::[Manitoba] What must a driver do at a stop sign? {
+=Come to a complete stop and proceed when safe
+~Slow down without stopping
+~Honk and continue
+~Speed through quickly
+}
+
+::Manitoba_Q15::[Manitoba] What must a driver do at a stop sign? {
+=Come to a complete stop and proceed when safe
+~Slow down without stopping
+~Honk and continue
+~Speed through quickly
+}
+
+::Manitoba_Q16::[Manitoba] What must a driver do at a stop sign? {
+=Come to a complete stop and proceed when safe
+~Slow down without stopping
+~Honk and continue
+~Speed through quickly
+}
+
+::Manitoba_Q17::[Manitoba] What must a driver do at a stop sign? {
+=Come to a complete stop and proceed when safe
+~Slow down without stopping
+~Honk and continue
+~Speed through quickly
+}
+
+::Manitoba_Q18::[Manitoba] What must a driver do at a stop sign? {
+=Come to a complete stop and proceed when safe
+~Slow down without stopping
+~Honk and continue
+~Speed through quickly
+}
+
+::Manitoba_Q19::[Manitoba] What must a driver do at a stop sign? {
+=Come to a complete stop and proceed when safe
+~Slow down without stopping
+~Honk and continue
+~Speed through quickly
+}
+
+::Manitoba_Q20::[Manitoba] What must a driver do at a stop sign? {
+=Come to a complete stop and proceed when safe
+~Slow down without stopping
+~Honk and continue
+~Speed through quickly
+}
